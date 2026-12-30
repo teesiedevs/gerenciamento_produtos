@@ -1,0 +1,12 @@
+{
+    "1": {
+        "nome": "laranja",
+        "preco": 5.5,
+        "categoria": "frutas"
+    },
+    "3": {
+        "nome": "Monitor",
+        "preco": 200,
+        "categoria": "Hardware"
+    }
+}
